@@ -1,6 +1,6 @@
 # User Management API
 
-API REST desarrollada en **ASP.NET Core (.NET 8)** para la gestión de
+API REST desarrollada en **ASP.NET Core (.NET 9)** para la gestión de
 usuarios, utilizando **PostgreSQL**, **Stored Procedures**, y buenas
 prácticas de arquitectura en capas.
 
@@ -20,7 +20,7 @@ El proyecto sigue una arquitectura limpia por capas:
 
 ## 🛠 Tecnologías utilizadas
 
--   ASP.NET Core 8
+-   ASP.NET Core 9
 -   PostgreSQL
 -   Dapper
 -   Npgsql
@@ -29,12 +29,10 @@ El proyecto sigue una arquitectura limpia por capas:
 
 ## 📂 Estructura del repositorio
 
-    /database
-     ├── 01_create_tables.sql
-     ├── 02_seed_data.sql
-     └── 03_stored_procedures.sql
+    /DataBase
+     └── user_management_db.sql
 
-    /src
+    /Coink.UserManagement.Backend
      ├── UserManagement.Api
      ├── UserManagement.Application
      ├── UserManagement.Domain
@@ -48,11 +46,9 @@ El proyecto sigue una arquitectura limpia por capas:
 CREATE DATABASE user_management_db;
 ```
 
-Ejecutar los scripts en el siguiente orden:
+Ejecutar el siguiente script:
 
-1.  `01_create_tables.sql`
-2.  `02_seed_data.sql`
-3.  `03_stored_procedures.sql`
+1.  `user_management_db.sql`
 
 ## ⚙ Configuración
 
@@ -73,14 +69,14 @@ Desde la raíz del proyecto:
 ``` bash
 dotnet restore
 dotnet build
-dotnet run --project src/UserManagement.Api
+dotnet run --project Coink.UserManagement.Backend/Coink.UserManagement.Backend.Api
 ```
 
 ## 📘 Swagger
 
 Una vez ejecutada la aplicación, acceder a:
 
-    https://localhost:{puerto}/swagger
+    https://localhost:7243/index.html
 
 Swagger permite probar el endpoint de creación de usuarios directamente.
 
@@ -126,6 +122,7 @@ Swagger permite probar el endpoint de creación de usuarios directamente.
 -   **Dapper** como micro ORM para mayor control y rendimiento.
 -   Separación de responsabilidades por capas.
 -   Inyección de dependencias para facilitar testing y mantenimiento.
+-   Uso del patron repository, si la app fuera un poco mas robusta y dependiendo de los requerimientos se podria usar otros patrones de diseño, como Unit Of Work, strategy, Mediator entre otros
 -   Swagger para documentación y pruebas.
 
 ## 👤 Autor
