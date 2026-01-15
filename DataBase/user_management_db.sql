@@ -1,6 +1,3 @@
---Crear Base de datos
-CREATE DATABASE user_management_db;
-
 --Crear tablas
 CREATE TABLE country (
     id SERIAL PRIMARY KEY,

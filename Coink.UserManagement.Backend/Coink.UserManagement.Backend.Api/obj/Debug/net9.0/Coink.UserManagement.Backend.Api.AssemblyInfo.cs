@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Coink.UserManagement.Backend.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35b50b1c2f4f087229cb5e109a962dac88d7a908")]
 [assembly: System.Reflection.AssemblyProductAttribute("Coink.UserManagement.Backend.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Coink.UserManagement.Backend.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
