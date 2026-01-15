@@ -1,0 +1,17 @@
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.deps.json
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Application.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Domain.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Application.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\bin\Debug\net9.0\Coink.UserManagement.Backend.Domain.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.AssemblyInfo.cs
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.Us.03F42541.Up2Date
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\refint\Coink.UserManagement.Backend.Infrastructure.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\Coink.UserManagement.Backend.Infrastructure.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Infrastructure\obj\Debug\net9.0\ref\Coink.UserManagement.Backend.Infrastructure.dll

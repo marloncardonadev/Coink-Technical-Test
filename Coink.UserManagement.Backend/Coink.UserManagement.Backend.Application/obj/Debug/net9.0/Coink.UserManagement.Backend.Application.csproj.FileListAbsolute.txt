@@ -1,0 +1,15 @@
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\bin\Debug\net9.0\Coink.UserManagement.Backend.Application.deps.json
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\bin\Debug\net9.0\Coink.UserManagement.Backend.Application.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\bin\Debug\net9.0\Coink.UserManagement.Backend.Application.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\bin\Debug\net9.0\Coink.UserManagement.Backend.Domain.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\bin\Debug\net9.0\Coink.UserManagement.Backend.Domain.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.csproj.AssemblyReference.cache
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.AssemblyInfo.cs
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.csproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.Us.B714E167.Up2Date
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\refint\Coink.UserManagement.Backend.Application.dll
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\Coink.UserManagement.Backend.Application.pdb
+C:\Users\asus\Desktop\Pruebas\PruebaCoink\Coink-Technical-Test\Coink.UserManagement.Backend\Coink.UserManagement.Backend.Application\obj\Debug\net9.0\ref\Coink.UserManagement.Backend.Application.dll
